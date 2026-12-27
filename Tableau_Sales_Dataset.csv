@@ -1,0 +1,25 @@
+Order_ID,Order_Date,Customer_Name,Region,Category,Sales,Quantity
+ORD001,2026-01-05,Aarav Sharma,North,Furniture,12500,2
+ORD002,2026-01-07,Diya Patel,West,Technology,28500,1
+ORD003,2026-01-09,Kabir Singh,South,Office Supplies,3200,4
+ORD004,2026-01-12,Meera Joshi,East,Furniture,9800,1
+ORD005,2026-01-15,Ishaan Verma,North,Technology,42000,2
+ORD006,2026-01-18,Anaya Rao,West,Office Supplies,2100,3
+ORD007,2026-01-21,Vivaan Gupta,South,Furniture,15700,2
+ORD008,2026-01-24,Sara Khan,East,Technology,36500,1
+ORD009,2026-02-02,Arjun Mehta,North,Office Supplies,4500,5
+ORD010,2026-02-05,Kiara Shah,West,Furniture,11200,1
+ORD011,2026-02-08,Reyansh Das,South,Technology,51000,2
+ORD012,2026-02-11,Aditi Nair,East,Office Supplies,2800,4
+ORD013,2026-02-14,Atharv Kulkarni,North,Furniture,18400,2
+ORD014,2026-02-17,Myra Iyer,West,Technology,33500,1
+ORD015,2026-02-20,Dev Malhotra,South,Office Supplies,3900,3
+ORD016,2026-02-23,Ira Kapoor,East,Furniture,14200,2
+ORD017,2026-03-01,Rudra Bose,North,Technology,47000,1
+ORD018,2026-03-04,Saanvi Reddy,West,Office Supplies,2600,4
+ORD019,2026-03-07,Advik Jain,South,Furniture,16800,2
+ORD020,2026-03-10,Tara Menon,East,Technology,39500,1
+ORD021,2026-03-13,Yuvaan Sethi,North,Office Supplies,5100,5
+ORD022,2026-03-16,Navya Pillai,West,Furniture,13200,1
+ORD023,2026-03-19,Krish Bhat,South,Technology,44500,2
+ORD024,2026-03-22,Riya Chawla,East,Office Supplies,3400,3

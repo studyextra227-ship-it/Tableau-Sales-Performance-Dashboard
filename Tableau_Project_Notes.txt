@@ -1,0 +1,25 @@
+SALES PERFORMANCE DASHBOARD – PROJECT NOTES
+
+Dataset: Tableau_Sales_Dataset.csv
+Tool: Tableau Public
+
+Dashboard components to build:
+1. Sales by Month: a line chart using Order_Date and SUM(Sales).
+2. Sales by Customer: a bar chart using Customer_Name and SUM(Sales).
+3. Sales by Region or Category: a bar chart using Region (or Category) and SUM(Sales).
+4. Interactive filter: add Region as a filter and show the filter on the dashboard.
+
+Suggested dashboard title:
+Sales Performance Dashboard
+
+Suggested 4–5 line insight summary:
+The dashboard compares sales performance across months, customers, and regions.
+The monthly sales chart helps identify changes in sales over time.
+The customer chart highlights which customers contribute the most revenue.
+The regional chart shows how sales are distributed across business regions.
+The Region filter allows viewers to explore the results for an individual region.
+
+Important:
+This is a small sample dataset created for this learning project, not actual company sales.
+Save your Tableau workbook as a Tableau Packaged Workbook (.twbx) if available,
+so the workbook and its data source stay together. Also keep the original CSV and this note.
